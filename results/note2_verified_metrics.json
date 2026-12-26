@@ -1,0 +1,376 @@
+{
+  "n_clean_unassociated": 3187,
+  "n_known_repeaters": 83,
+  "temporal_clustering_benchmark": {
+    "n2_repeaters_count": 24,
+    "n2_rep_frac_dt_le_15d": 29.17,
+    "source_weighted_rep_frac_dt_le_15d": 28.48,
+    "rand_frac_dt_le_15d": 1.87,
+    "bf_dt_n2_le15": 15.63,
+    "bf_dt_n2_gt15": 0.72,
+    "bf_dt_sw_le15": 15.26,
+    "bf_dt_sw_gt15": 0.73
+  },
+  "isolated_pairs": [
+    {
+      "pair": "FRB20211116C / FRB20211129A",
+      "tag": "NEW_CANDIDATE_1",
+      "ra_mid": 330.0865,
+      "dec_mid": 22.2509,
+      "sep_deg": 0.0662,
+      "sep_arcmin": 3.97,
+      "ddec_arcmin": 0.25,
+      "dm_a": 885.41,
+      "dm_b": 887.03,
+      "ddm_fitb": 1.62,
+      "dm_err_comb": 0.34,
+      "ddm_sigma_formal": 4.7,
+      "ddm_bonsai": 0.81,
+      "dm_exc_ymw16": 839.7,
+      "dt_days": 12.97,
+      "k_sub": [
+        3,
+        1
+      ],
+      "bw_mhz": [
+        78.1,
+        95.4
+      ],
+      "med_w_ms": [
+        3.07,
+        6.64
+      ],
+      "scat_ms": [
+        0.0,
+        10.56
+      ],
+      "exp_up_hr": [
+        95.6,
+        82.3
+      ],
+      "exp_low_hr": [
+        0.0,
+        0.0
+      ],
+      "exp_total_hr": [
+        95.6,
+        82.3
+      ],
+      "area_90_1lobe_deg2": 0.979,
+      "r_cc_local_1lobe": 0.38,
+      "r_cc_local_3lobe_heuristic": 1.14,
+      "r_cc_global_1lobe": 1.46,
+      "r_cc_global_3lobe_heuristic": 4.39,
+      "bf_morph_a_sw": 6.1,
+      "bf_morph_b_sw": 4.48,
+      "bf_morph_prod_sw": 27.33,
+      "bf_dt_n2_exploratory": 15.63,
+      "nearest_known_repeater": {
+        "name": "FRB20190117A",
+        "sep_deg": 5.12,
+        "ddm": 489.5
+      },
+      "fast_observable": true
+    },
+    {
+      "pair": "FRB20220607C / FRB20220621D",
+      "tag": "NEW_CANDIDATE_2",
+      "ra_mid": 110.9831,
+      "dec_mid": 74.59,
+      "sep_deg": 0.0319,
+      "sep_arcmin": 1.91,
+      "ddec_arcmin": 0.14,
+      "dm_a": 702.57,
+      "dm_b": 701.0,
+      "ddm_fitb": 1.57,
+      "dm_err_comb": 0.27,
+      "ddm_sigma_formal": 5.8,
+      "ddm_bonsai": 2.43,
+      "dm_exc_ymw16": 649.1,
+      "dt_days": 13.97,
+      "k_sub": [
+        1,
+        2
+      ],
+      "bw_mhz": [
+        284.4,
+        104.7
+      ],
+      "med_w_ms": [
+        3.72,
+        4.98
+      ],
+      "scat_ms": [
+        0.0,
+        0.0
+      ],
+      "exp_up_hr": [
+        282.5,
+        286.7
+      ],
+      "exp_low_hr": [
+        226.1,
+        228.0
+      ],
+      "exp_total_hr": [
+        508.6,
+        514.8
+      ],
+      "area_90_1lobe_deg2": 1.383,
+      "r_cc_local_1lobe": 2.57,
+      "r_cc_local_3lobe_heuristic": 7.7,
+      "r_cc_global_1lobe": 2.0,
+      "r_cc_global_3lobe_heuristic": 6.01,
+      "bf_morph_a_sw": 1.98,
+      "bf_morph_b_sw": 4.97,
+      "bf_morph_prod_sw": 9.81,
+      "bf_dt_n2_exploratory": 15.63,
+      "nearest_known_repeater": {
+        "name": "FRB20210323C",
+        "sep_deg": 3.79,
+        "ddm": 413.5
+      },
+      "fast_observable": false
+    },
+    {
+      "pair": "FRB20200511C / FRB20211128E",
+      "tag": "PRIOR_COMMUNITY_SKYDEX",
+      "ra_mid": 20.1853,
+      "dec_mid": 51.1487,
+      "sep_deg": 0.0066,
+      "sep_arcmin": 0.4,
+      "ddec_arcmin": 0.35,
+      "dm_a": 1835.04,
+      "dm_b": 1834.86,
+      "ddm_fitb": 0.18,
+      "dm_err_comb": 0.5,
+      "ddm_sigma_formal": 0.4,
+      "ddm_bonsai": 1.21,
+      "dm_exc_ymw16": 1706.4,
+      "dt_days": 565.45,
+      "k_sub": [
+        1,
+        1
+      ],
+      "bw_mhz": [
+        194.8,
+        164.3
+      ],
+      "med_w_ms": [
+        2.88,
+        3.14
+      ],
+      "scat_ms": [
+        0.0,
+        0.0
+      ],
+      "exp_up_hr": [
+        120.6,
+        121.2
+      ],
+      "exp_low_hr": [
+        0.0,
+        0.0
+      ],
+      "exp_total_hr": [
+        120.6,
+        121.2
+      ],
+      "area_90_1lobe_deg2": 1.581,
+      "r_cc_local_1lobe": 0.04,
+      "r_cc_local_3lobe_heuristic": 0.13,
+      "r_cc_global_1lobe": 1.46,
+      "r_cc_global_3lobe_heuristic": 4.39,
+      "bf_morph_a_sw": 2.59,
+      "bf_morph_b_sw": 3.36,
+      "bf_morph_prod_sw": 8.72,
+      "bf_dt_n2_exploratory": 0.72,
+      "nearest_known_repeater": {
+        "name": "FRB20190915D",
+        "sep_deg": 7.06,
+        "ddm": 1346.2
+      },
+      "fast_observable": true
+    },
+    {
+      "pair": "FRB20200919A / FRB20210111A",
+      "tag": "ISOLATED_PAIR_4",
+      "ra_mid": 206.2926,
+      "dec_mid": 15.7354,
+      "sep_deg": 0.0056,
+      "sep_arcmin": 0.33,
+      "ddec_arcmin": 0.14,
+      "dm_a": 381.59,
+      "dm_b": 381.09,
+      "ddm_fitb": 0.5,
+      "dm_err_comb": 0.15,
+      "ddm_sigma_formal": 3.4,
+      "ddm_bonsai": 0.81,
+      "dm_exc_ymw16": 360.3,
+      "dt_days": 113.69,
+      "k_sub": [
+        1,
+        1
+      ],
+      "bw_mhz": [
+        135.3,
+        96.8
+      ],
+      "med_w_ms": [
+        1.45,
+        1.89
+      ],
+      "scat_ms": [
+        0.0,
+        0.0
+      ],
+      "exp_up_hr": [
+        69.3,
+        69.3
+      ],
+      "exp_low_hr": [
+        0.0,
+        0.0
+      ],
+      "exp_total_hr": [
+        69.3,
+        69.3
+      ],
+      "area_90_1lobe_deg2": 1.92,
+      "r_cc_local_1lobe": 0.57,
+      "r_cc_local_3lobe_heuristic": 1.72,
+      "r_cc_global_1lobe": 1.78,
+      "r_cc_global_3lobe_heuristic": 5.33,
+      "bf_morph_a_sw": 3.18,
+      "bf_morph_b_sw": 4.55,
+      "bf_morph_prod_sw": 14.48,
+      "bf_dt_n2_exploratory": 0.72,
+      "nearest_known_repeater": {
+        "name": "FRB20210822E",
+        "sep_deg": 14.36,
+        "ddm": 61.6
+      },
+      "fast_observable": true
+    },
+    {
+      "pair": "FRB20200814C / FRB20210829A",
+      "tag": "ISOLATED_PAIR_5",
+      "ra_mid": 117.2935,
+      "dec_mid": 54.0782,
+      "sep_deg": 0.1202,
+      "sep_arcmin": 7.21,
+      "ddec_arcmin": 6.1,
+      "dm_a": 801.59,
+      "dm_b": 801.95,
+      "ddm_fitb": 0.37,
+      "dm_err_comb": 0.11,
+      "ddm_sigma_formal": 3.5,
+      "ddm_bonsai": 0.4,
+      "dm_exc_ymw16": 748.3,
+      "dt_days": 379.96,
+      "k_sub": [
+        1,
+        1
+      ],
+      "bw_mhz": [
+        124.9,
+        68.5
+      ],
+      "med_w_ms": [
+        0.78,
+        0.96
+      ],
+      "scat_ms": [
+        12.24,
+        5.58
+      ],
+      "exp_up_hr": [
+        124.7,
+        148.2
+      ],
+      "exp_low_hr": [
+        0.0,
+        0.0
+      ],
+      "exp_total_hr": [
+        124.7,
+        148.2
+      ],
+      "area_90_1lobe_deg2": 0.829,
+      "r_cc_local_1lobe": 0.44,
+      "r_cc_local_3lobe_heuristic": 1.32,
+      "r_cc_global_1lobe": 0.77,
+      "r_cc_global_3lobe_heuristic": 2.3,
+      "bf_morph_a_sw": 1.37,
+      "bf_morph_b_sw": 2.36,
+      "bf_morph_prod_sw": 3.24,
+      "bf_dt_n2_exploratory": 0.72,
+      "nearest_known_repeater": {
+        "name": "FRB20211227A",
+        "sep_deg": 4.84,
+        "ddm": 147.7
+      },
+      "fast_observable": true
+    },
+    {
+      "pair": "FRB20211127E / FRB20220623D",
+      "tag": "ISOLATED_PAIR_6",
+      "ra_mid": 256.1757,
+      "dec_mid": 69.5336,
+      "sep_deg": 0.145,
+      "sep_arcmin": 8.7,
+      "ddec_arcmin": 0.33,
+      "dm_a": 840.11,
+      "dm_b": 842.56,
+      "ddm_fitb": 2.45,
+      "dm_err_comb": 1.65,
+      "ddm_sigma_formal": 1.5,
+      "ddm_bonsai": 2.43,
+      "dm_exc_ymw16": 804.0,
+      "dt_days": 207.43,
+      "k_sub": [
+        1,
+        1
+      ],
+      "bw_mhz": [
+        107.4,
+        143.8
+      ],
+      "med_w_ms": [
+        5.19,
+        5.54
+      ],
+      "scat_ms": [
+        0.0,
+        23.98
+      ],
+      "exp_up_hr": [
+        206.7,
+        212.8
+      ],
+      "exp_low_hr": [
+        0.0,
+        0.0
+      ],
+      "exp_total_hr": [
+        206.7,
+        212.8
+      ],
+      "area_90_1lobe_deg2": 1.617,
+      "r_cc_local_1lobe": 2.55,
+      "r_cc_local_3lobe_heuristic": 7.66,
+      "r_cc_global_1lobe": 3.67,
+      "r_cc_global_3lobe_heuristic": 11.0,
+      "bf_morph_a_sw": 4.75,
+      "bf_morph_b_sw": 3.73,
+      "bf_morph_prod_sw": 17.71,
+      "bf_dt_n2_exploratory": 0.72,
+      "nearest_known_repeater": {
+        "name": "FRB20181017A",
+        "sep_deg": 1.25,
+        "ddm": 440.4
+      },
+      "fast_observable": false
+    }
+  ]
+}
